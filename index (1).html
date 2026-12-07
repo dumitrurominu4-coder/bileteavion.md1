@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyFly Moldova | Bilete de Avion Ieftine în Toată Lumea</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">✈ Sky<span>Fly</span></a>
+            <nav class="nav-links">
+                <a href="#oferte">Oferte Speciale</a>
+                <a href="#destinatii">Destinații pe Țări</a>
+                <a href="#companii">Companii Aeriene</a>
+                <a href="#avantaje">De ce noi?</a>
+                <a href="#faq">Întrebări Frecvente</a>
+            </nav>
+            <div class="nav-actions">
+                <span class="currency-badge">€ EUR</span>
+                <a href="#cautare" class="btn-outline">Rezervările Mele</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="cautare">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">🔥 Zboruri directe din Chișinău (RMO) spre peste 60 de țări</span>
+            <h1>Descoperă lumea la cele mai mici prețuri</h1>
+            <p>Compară sute de companii aeriene și rezervă bilete de avion fără taxe ascunse, rapid și sigur.</p>
+
+            <div class="search-box">
+                <div class="trip-types">
+                    <label class="radio-pill active">
+                        <input type="radio" name="trip" checked> Dus - Întors
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="trip"> Doar Dus
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="trip"> Multi-destinație
+                    </label>
+                </div>
+
+                <form class="search-grid">
+                    <div class="input-group">
+                        <label>🛫 Plecare din</label>
+                        <input type="text" value="Chișinău (RMO)" placeholder="Oraș sau aeroport">
+                    </div>
+                    <div class="input-group">
+                        <label>🛬 Destinație</label>
+                        <input type="text" placeholder="Oriunde (ex. Londra, Roma, Dubai)">
+                    </div>
+                    <div class="input-group">
+                        <label>📅 Data plecării</label>
+                        <input type="date" value="2027-01-15">
+                    </div>
+                    <div class="input-group">
+                        <label>📅 Data întoarcerii</label>
+                        <input type="date" value="2027-01-22">
+                    </div>
+                    <div class="input-group">
+                        <label>👥 Pasageri & Clasă</label>
+                        <select>
+                            <option>1 Adult, Economy</option>
+                            <option>2 Adulți, Economy</option>
+                            <option>2 Adulți, 1 Copil</option>
+                            <option>1 Adult, Business</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-search">🔍 Caută Zboruri</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="airlines-bar" id="companii">
+        <div class="container">
+            <p class="airlines-title">Parteneri oficiali și companii aeriene disponibile</p>
+            <div class="airlines-logos">
+                <span>✈ Wizz Air</span>
+                <span>✈ FlyOne</span>
+                <span>✈ HiSky</span>
+                <span>✈ Turkish Airlines</span>
+                <span>✈ Austrian Airlines</span>
+                <span>✈ LOT Polish</span>
+                <span>✈ TAROM</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light" id="oferte">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Cele mai bune oferte din Chișinău (RMO)</h2>
+                    <p>Tarife reale orientative pentru zboruri directe sau cu escală scurtă.</p>
+                </div>
+                <div class="filter-tabs">
+                    <span class="tab active">Toate</span>
+                    <span class="tab">Europa</span>
+                    <span class="tab">Vacanțe la Mare</span>
+                    <span class="tab">Intercontinental</span>
+                </div>
+            </div>
+
+            <div class="flights-grid">
+                <div class="flight-card">
+                    <div class="card-banner b-ro">
+                        <span class="badge-direct">Zbor Direct • 55 min</span>
+                        <span class="city-code">OTP</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ București</h3>
+                            <span class="country">România (OTP)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 TAROM / HiSky</span>
+                            <span>📅 Ian - Mar</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>49 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-it">
+                        <span class="badge-direct">Zbor Direct • 2h 25m</span>
+                        <span class="city-code">FCO</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Roma</h3>
+                            <span class="country">Italia (FCO)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 Wizz Air / FlyOne</span>
+                            <span>📅 Ian - Apr</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>55 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-uk">
+                        <span class="badge-direct">Zbor Direct • 3h 20m</span>
+                        <span class="city-code">LTN</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Londra</h3>
+                            <span class="country">Marea Britanie (LTN)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 Wizz Air / FlyOne</span>
+                            <span>📅 Feb - Mai</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>69 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-tr">
+                        <span class="badge-direct">Zbor Direct • 1h 35m</span>
+                        <span class="city-code">IST</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Istanbul</h3>
+                            <span class="country">Turcia (IST)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 Turkish Airlines</span>
+                            <span>📅 Zilnic</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>89 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-fr">
+                        <span class="badge-direct">Zbor Direct • 3h 10m</span>
+                        <span class="city-code">CDG</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Paris</h3>
+                            <span class="country">Franța (BVA / CDG)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 HiSky / FlyOne</span>
+                            <span>📅 Mar - Iun</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>79 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-at">
+                        <span class="badge-direct">Zbor Direct • 1h 45m</span>
+                        <span class="city-code">VIE</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Viena</h3>
+                            <span class="country">Austria (VIE)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 Austrian Airlines</span>
+                            <span>📅 Ian - Mar</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>75 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-es">
+                        <span class="badge-direct">Zbor Direct • 3h 30m</span>
+                        <span class="city-code">BCN</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Barcelona</h3>
+                            <span class="country">Spania (BCN)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 FlyOne / HiSky</span>
+                            <span>📅 Apr - Aug</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>95 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-ae">
+                        <span class="badge-direct">Zbor Direct • 4h 50m</span>
+                        <span class="city-code">DXB</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ Dubai</h3>
+                            <span class="country">Emiratele Arabe Unite (DXB)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 FlyOne / FlyDubai</span>
+                            <span>📅 Ian - Apr</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>189 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flight-card">
+                    <div class="card-banner b-us">
+                        <span class="badge-stop">1 Escală • 13h 15m</span>
+                        <span class="city-code">JFK</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="route-title">
+                            <h3>Chișinău ➔ New York</h3>
+                            <span class="country">SUA (JFK)</span>
+                        </div>
+                        <div class="flight-meta">
+                            <span>🏢 LOT / Turkish Airlines</span>
+                            <span>📅 Feb - Mai</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <small>de la</small>
+                                <strong>465 €</strong>
+                            </div>
+                            <a href="#cautare" class="btn-book">Rezervă</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="destinatii">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Explorează Zboruri după Țară</h2>
+                <p>Alege țara dorită și vezi cele mai bune conexiuni aeriene disponibile.</p>
+            </div>
+
+            <div class="countries-grid">
+                <div class="country-card tall c-it">
+                    <div class="country-overlay">
+                        <h3>Italia</h3>
+                        <p>Roma, Milano, Veneția, Bologna • de la <strong>45 €</strong></p>
+                    </div>
+                </div>
+                <div class="country-card c-de">
+                    <div class="country-overlay">
+                        <h3>Germania</h3>
+                        <p>Frankfurt, Berlin, Dortmund, München • de la <strong>59 €</strong></p>
+                    </div>
+                </div>
+                <div class="country-card c-gr">
+                    <div class="country-overlay">
+                        <h3>Grecia</h3>
+                        <p>Atena, Salonic, Heraklion • de la <strong>65 €</strong></p>
+                    </div>
+                </div>
+                <div class="country-card c-es">
+                    <div class="country-overlay">
+                        <h3>Spania</h3>
+                        <p>Madrid, Barcelona, Valencia, Alicante • de la <strong>85 €</strong></p>
+                    </div>
+                </div>
+                <div class="country-card c-th">
+                    <div class="country-overlay">
+                        <h3>Thailanda & Asia</h3>
+                        <p>Bangkok, Phuket, Tokyo • de la <strong>520 €</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light" id="avantaje">
+        <div class="container">
+            <div class="section-header center">
+                <h2>De ce să rezervi biletele pe SkyFly?</h2>
+                <p>Peste 150.000 de pasageri călătoresc anual cu noi în siguranță.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="icon-circle">🏷️</div>
+                    <h3>Prețuri Transparente</h3>
+                    <p>Tarifele afișate includ toate taxele de aeroport, fără comisioane ascunse la finalizarea plății.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">🎧</div>
+                    <h3>Suport Clienți 24/7</h3>
+                    <p>Echipa noastră din Chișinău îți stă la dispoziție non-stop în limba română, rusă și engleză.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">🛡️</div>
+                    <h3>Plată 100% Securizată</h3>
+                    <p>Plătește rapid cu cardul bancar (Visa/Mastercard), Apple Pay, Google Pay sau prin transfer.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon-circle">🧳</div>
+                    <h3>Check-in Gratuit</h3>
+                    <p>Efectuăm automat check-in-ul online pentru tine și îți trimitem biletele direct pe WhatsApp și Email.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="faq">
+        <div class="container faq-container">
+            <div class="section-header center">
+                <h2>Întrebări Frecvente</h2>
+                <p>Tot ce trebuie să știi înainte de a cumpăra biletul de avion.</p>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>Când este cel mai bun moment pentru a cumpăra bilete de avion ieftine?</summary>
+                    <p>Pentru zborurile europene, cele mai mici prețuri se găsesc de obicei cu 4 până la 8 săptămâni înainte de plecare. Pentru destinații intercontinentale (SUA, Asia), recomandăm rezervarea cu 3-5 luni în avans.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Ce bagaj este inclus în prețul de bază al biletului?</summary>
+                    <p>Tariful standard (Basic/Light) include un bagaj mic de mână (rucsac sau geantă de laptop cu dimensiunile max. 40x30x20 cm). Poți adăuga oricând troller de cabină (10 kg) sau bagaj de cală (20-23 kg) în timpul rezervării.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Pot modifica data zborului sau numele pasagerului după emiterea biletului?</summary>
+                    <p>Da, majoritatea companiilor aeriene permit modificarea datei de zbor contra unei taxe de modificare plus eventuala diferență de tarif. Contactează echipa noastră de suport pentru asistență rapidă.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container newsletter-box">
+            <div class="newsletter-text">
+                <h2>Prinde erorile de preț și promoțiile flash!</h2>
+                <p>Abonează-te și primești săptămânal alerte cu bilete de avion de la 29 €.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Introdu adresa ta de email..." required>
+                <button type="submit">Mă Abonez</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">✈ Sky<span>Fly</span></a>
+                <p>Agenția ta de încredere pentru bilete de avion în orice colț al lumii. Zboară simplu, rapid și avantajos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Destinații Populare</h4>
+                <ul>
+                    <li><a href="#">Bilete Chișinău - Londra</a></li>
+                    <li><a href="#">Bilete Chișinău - Roma</a></li>
+                    <li><a href="#">Bilete Chișinău - Istanbul</a></li>
+                    <li><a href="#">Bilete Chișinău - Paris</a></li>
+                    <li><a href="#">Bilete Chișinău - București</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Informații Utile</h4>
+                <ul>
+                    <li><a href="#">Despre Noi</a></li>
+                    <li><a href="#">Reguli Bagaje</a></li>
+                    <li><a href="#">Termeni și Condiții</a></li>
+                    <li><a href="#">Politica de Confidențialitate</a></li>
+                    <li><a href="#">Contacte</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Chișinău</h4>
+                <ul class="contact-list">
+                    <li>📍 Bd. Ștefan cel Mare 132, Chișinău</li>
+                    <li>📞 +373 22 000 000</li>
+                    <li>✉️ suport@skyfly.md</li>
+                    <li>🕒 Suport Online: 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 SkyFly Travel Moldova. Toate drepturile rezervate. | <strong>Realizat de Rominu Dmitrii</strong></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
